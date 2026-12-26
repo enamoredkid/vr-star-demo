@@ -387,6 +387,15 @@ h2{letter-spacing:-.025em}
 }
 
 
+.visit{display:grid;grid-template-columns: minmax(305px,32%) 1fr;gap:4vw;align-items:center;margin-top:clamp(24px,3vw,54px)}
+.visit iframe{width:100%;height:clamp(386px,31vw,495px);border:0;border-radius:20px;background:#232331}
+.places h3{display:flex;align-items:center;gap:14px;font-size:clamp(1.05rem,1.35vw,1.35rem)}
+.places h3 svg{color:var(--lilac)}
+.places p{margin:4px 0 25px 38px;color:#d4d1e4;font-size:1.04rem}
+.places .action{margin-top:8px}
+footer .book{white-space:nowrap;font-size:1rem}
+@media(max-width:800px){.visit{grid-template-columns:100%;gap:24px}.visit iframe{height:320px}.places .action{width:100%}.places p{margin-bottom:18px}}
+
 </style>
 <!--
 Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
@@ -654,16 +663,21 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </section>
 <section class="contacts" id="contacts">
  <div class="wrap block">
- <h2>Как нас найти</h2>
- <div class="columns">
- <div><h3><svg class="icon " aria-hidden="true"><use href="#i-pin"></use></svg>Адрес</h3><p>Ростов-на-Дону,<br>проспект Михаила Нагибина, 34</p><a class="link" href="https://yandex.ru/maps/org/vr_star/94390188832/" target="_blank" rel="noopener noreferrer">Открыть в Яндекс Картах</a></div>
- <div><h3><svg class="icon " aria-hidden="true"><use href="#i-time"></use></svg>Часы работы</h3><p>Ежедневно<br>с 10:00 до 22:00</p><button class="link book">Забронировать игру</button></div>
- <div><h3><svg class="icon " aria-hidden="true"><use href="#i-phone"></use></svg>Связаться с нами</h3><p><a href="tel:+79614365483">+7 961 436-54-83</a><br><a href="https://t.me/rostov_vr" target="_blank" rel="noopener noreferrer">@rostov_vr</a></p><a class="link" href="https://t.me/rostov_vr" target="_blank" rel="noopener noreferrer">Написать в Telegram</a></div>
- </div>
- </div>
-</section>
+ <h2>Как добраться</h2>
+<div class="visit">
+<div class="places">
+<h3><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>Ростов-на-Дону</h3>
+<p>Пр. Михаила Нагибина, 34</p>
+<h3><svg class="icon" aria-hidden="true"><use href="#i-time"></use></svg>Ежедневно</h3>
+<p>С 10:00 до 22:00</p>
+<h3><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg><a href="tel:+79614365483">+7 961 436-54-83</a></h3>
+<p><a class="link" href="https://t.me/rostov_vr" target="_blank" rel="noopener">Написать в Telegram</a></p>
+<a class="action" href="https://yandex.ru/maps/?mode=routes&amp;rtext=~47.262406%2C39.719774" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-map"></use></svg>Построить маршрут</a>
+</div>
+<iframe title="VR Star на Яндекс Картах, проспект Михаила Нагибина, 34" loading="lazy" src="https://yandex.ru/map-widget/v1/?ll=39.719774%2C47.262406&amp;z=16&amp;pt=39.719774%2C47.262406%2Cpm2vvm&amp;theme=dark" allowfullscreen></iframe>
+</div></div></section>
 </main>
-<footer><div class="wrap"><a href="#top" class="brand" aria-label="VR Star, на главную"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NyA0OSI+PHBhdGggZmlsbD0iI2NiZmY1NCIgZD0iTTMzIDFjLTEgMTYgMSAxOSAxOCAyMUMzNCAyNSAyOSAzMCAyMyA0OGMxLTE2LTItMjAtMTktMjFDMjIgMjMgMjcgMTkgMzMgMVoiLz48cGF0aCBkPSJNMTUgMjJDNyAyNyAxIDMzIDMgMzUuNWMyLjYgMy44IDE1LjkuNCAyOS44LTYuMUM0Ni4yIDIzIDU2IDE1LjkgNTQgMTIuNWMtMS42LTIuNy04LjYtMS44LTE2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NiZmY1NCIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=" alt="" width="57" height="49"><span>VR STAR</span></a><p>Демоверсия сайта VR Star. Изображения иллюстративные.</p><a href="https://vrstar.clients.site/" target="_blank" rel="noopener">Страница клуба</a></div></footer>
+<footer><div class="wrap"><a href="#top" class="brand" aria-label="VR Star, на главную"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NyA0OSI+PHBhdGggZmlsbD0iI2NiZmY1NCIgZD0iTTMzIDFjLTEgMTYgMSAxOSAxOCAyMUMzNCAyNSAyOSAzMCAyMyA0OGMxLTE2LTItMjAtMTktMjFDMjIgMjMgMjcgMTkgMzMgMVoiLz48cGF0aCBkPSJNMTUgMjJDNyAyNyAxIDMzIDMgMzUuNWMyLjYgMy44IDE1LjkuNCAyOS44LTYuMUM0Ni4yIDIzIDU2IDE1LjkgNTQgMTIuNWMtMS42LTIuNy04LjYtMS44LTE2IDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2NiZmY1NCIgc3Ryb2tlLXdpZHRoPSIyLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=" alt="" width="57" height="49"><span>VR STAR</span></a><p>Демоверсия сайта VR Star. Изображения иллюстративные.</p><button class="link book">Забронировать игру</button></div></footer>
 <dialog id="panel" aria-labelledby="panelTitle">
  <div class="dialog-body">
  <div class="bar"><button class="back circle prev" aria-label="Назад" hidden><svg class="icon " aria-hidden="true"><use href="#i-chev"></use></svg></button><h2 tabindex="-1" id="panelTitle"></h2><button class="circle close" aria-label="Закрыть"><svg class="icon " aria-hidden="true"><use href="#i-close"></use></svg></button></div>
